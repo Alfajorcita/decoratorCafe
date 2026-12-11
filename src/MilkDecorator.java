@@ -1,4 +1,12 @@
-package PACKAGE_NAME;
+public class MilkDecorator extends CoffeeDecorator{
 
-public class MilkDecorator {
+    public MilkDecorator(Coffee coffee) {
+        super(coffee);
+    }
+
+    @Override
+    public String prepare() {
+        return super.prepare() + " with milk";
+    }
+
 }

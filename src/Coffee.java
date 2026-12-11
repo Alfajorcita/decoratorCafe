@@ -1,4 +1,5 @@
-package PACKAGE_NAME;
+public interface Coffee {
 
-public interface Coffe {
+    public String prepare();
+
 }

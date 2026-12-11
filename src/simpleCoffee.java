@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
+public class simpleCoffee implements Coffee {
 
-public class simpleCoffe {
+    public String prepare() {
+        return "Coffee";
+    }
 }
